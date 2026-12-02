@@ -5,6 +5,7 @@ authors:
   - javier-del-campo
 image:
   focal_point: 'center'
+  caption: '*Dendrogyra cylindrus* colony with tissue loss. Photo: Brad Weiler'
 ---
 
 Our new review in *Trends in Microbiology*, led by [Brad Weiler](/author/bradley-weiler/), argues that coral disease is a property of the whole holobiont, and explores how artificial intelligence can help us find where and when it really begins. 🪸🦠🤖
