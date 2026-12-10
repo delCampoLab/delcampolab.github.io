@@ -1,6 +1,6 @@
 ---
 title: Welcome to the Lab, Paula!
-date: 2026-12-02
+date: 2026-12-10
 authors:
   - javier-del-campo
 image:
